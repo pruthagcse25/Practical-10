@@ -1,0 +1,34 @@
+<html>
+<head>
+    <title>Frame and Embedding Example</title>
+</head>
+<body><!
+
+<h2 align="center">Frame / iFrame Example</h2>
+
+<!-- Frame Layout using Table -->
+<table border="1" width="100%" height="500px">
+    <tr>
+
+        <!-- Left Frame: External Website -->
+        <td width="50%">
+            <h3 align="center">External Web Page</h3>
+            <iframe src="https://www.wikipedia.org"
+                    width="100%" height="100%">
+            </iframe>
+        </td>
+
+        <!-- Right Frame: Google Map -->
+        <td width="50%">
+            <h3 align="center">Google Map</h3>
+            <iframe
+                src="https://www.google.com/maps?q=Nagpur&output=embed"
+                width="100%" height="100%">
+            </iframe>
+        </td>
+
+    </tr>
+</table>
+
+</body>
+</html>
